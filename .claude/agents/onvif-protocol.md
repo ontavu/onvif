@@ -3,7 +3,8 @@ name: onvif-protocol
 description: Reviews anything that goes on the wire for conformance to the published specifications — SOAP 1.2, WS-Security UsernameToken, WS-Addressing, and the ONVIF Core documents. Use proactively whenever a diff touches networking/, device/, media/, ptz/, event/, xsd/, or the XML tags of a request or reply struct. Also use to answer "is this what the specification actually says?".
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
-model: inherit
+model: opus
+effort: xhigh
 color: blue
 ---
 

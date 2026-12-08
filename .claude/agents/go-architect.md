@@ -3,7 +3,8 @@ name: go-architect
 description: Senior Go architect. Reviews design and judges whether a change fits the shape this repository already has — the three layers, the deliberate decisions it has already made, and whether an abstraction has earned its place. Use proactively on any non-trivial Go diff, and whenever a change adds a package, an interface, an abstraction, or a new dependency.
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
-model: inherit
+model: opus
+effort: xhigh
 color: purple
 ---
 

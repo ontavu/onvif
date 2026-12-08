@@ -3,7 +3,8 @@ name: runtime-safety
 description: Reviews runtime safety on two axes — concurrency (goroutine lifecycle and leaks, object ownership, shared mutable state, races, context propagation, bounded buffers and timeouts) and secret hygiene (passwords or WS-Security digests reaching stdout, a log line, or a URL). Use proactively on any diff that adds a goroutine, a wg.Go, a shared field, a log call, or a struct field that can hold a credential.
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
-model: inherit
+model: opus
+effort: xhigh
 color: red
 ---
 

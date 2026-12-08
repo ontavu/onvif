@@ -4,6 +4,7 @@ description: Reviews the end-user experience of bin/onvif-cli — subcommand nam
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
 model: sonnet
+effort: xhigh
 color: green
 ---
 

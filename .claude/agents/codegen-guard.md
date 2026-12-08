@@ -4,6 +4,7 @@ description: Reviews the profile manifests in sdk/profiles/*.profile against the
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
 model: sonnet
+effort: xhigh
 color: yellow
 ---
 
